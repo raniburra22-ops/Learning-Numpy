@@ -2,5 +2,7 @@
 
 import numpy as np
 a = np.random.randint(1,100,15)
-oyprint(np.expand_dims(a,axis=0).shape)
+print(a.shape)
+print(np.expand_dims(a,axis=0))
+print(np.expand_dims(a,axis=0).shape)
 print(np.expand_dims(a,axis=1))
